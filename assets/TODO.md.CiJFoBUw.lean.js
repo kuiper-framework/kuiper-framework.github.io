@@ -1,1 +1,0 @@
-import{_ as r,o as t,c as i,a2 as o}from"./chunks/framework.B-x0n3SD.js";const g=JSON.parse('{"title":"TODO","description":"","frontmatter":{},"headers":[],"relativePath":"TODO.md","filePath":"TODO.md"}'),n={name:"TODO.md"};function s(l,e,a,c,d,u){return t(),i("div",null,[...e[0]||(e[0]=[o("",5)])])}const T=r(n,[["render",s]]);export{g as __pageData,T as default};
